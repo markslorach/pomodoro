@@ -4,6 +4,8 @@
 
 A simple, customisable digital clock-style Pomodoro timer designed for Notion embeds, the web and macOS.
 
+**Live site:** [https://pomodoro.markslorach.com/](https://pomodoro.markslorach.com/)
+
 ## Features
 
 - Customisable focus and break durations
