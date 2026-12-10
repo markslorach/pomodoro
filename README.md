@@ -15,6 +15,11 @@ A simple, customisable digital clock-style Pomodoro timer designed for Notion em
 
 ## Getting Started
 
+### Prerequisites
+
+- Node.js 20 or newer (a currently supported LTS release is recommended)
+- pnpm 10.11.0, matching the `packageManager` field in `package.json`
+
 ### Installation
 
 ```bash
