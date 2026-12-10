@@ -53,7 +53,7 @@ pnpm preview
 Developing and building the timer as a native macOS application requires [Tauri](https://tauri.app/). This wraps the app in a lightweight desktop shell.
 
 #### Prerequisites
-- [Rust](https://www.rust-lang.org/tools/install)
+- [Rust](https://www.rust-lang.org/tools/install) 1.88 or newer
 - Xcode Command Line Tools
 
 #### Development
