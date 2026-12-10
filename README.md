@@ -56,6 +56,9 @@ Developing and building the timer as a native macOS application requires [Tauri]
 - [Rust](https://www.rust-lang.org/tools/install) 1.88 or newer
 - Xcode Command Line Tools
 
+Keep `@tauri-apps/api` in `package.json` and `tauri` in `src-tauri/Cargo.toml`
+on the same major/minor release line. They currently use 2.11.x.
+
 #### Development
 
 To run the macOS app in development mode -

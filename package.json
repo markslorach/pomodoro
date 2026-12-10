@@ -18,7 +18,7 @@
     "@bradgarropy/use-countdown": "^2.0.1",
     "@radix-ui/react-slider": "^1.6.4",
     "@tailwindcss/vite": "^4.3.5",
-    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/api": "~2.11.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.503.0",
